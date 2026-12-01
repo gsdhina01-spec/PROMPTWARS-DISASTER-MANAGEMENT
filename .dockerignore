@@ -1,0 +1,12 @@
+.venv/
+backend/.venv/
+frontend/node_modules/
+.git/
+certs/
+.env
+frontend/.env
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/outputs/
+samples/
